@@ -19,8 +19,8 @@
     box-sizing: border-box;
   }
   img {
-    max-width: 90vw;
-    max-height: 60vh;
+    max-width: min(90vw, 420px);
+    max-height: 50vh;
     border-radius: 8px;
     box-shadow: 0 8px 30px rgba(0,0,0,0.5);
   }
@@ -36,11 +36,31 @@
   a.button:hover {
     background: #3e9c6a;
   }
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
 </style>
 </head>
 <body>
-  <h1>Alpine Linux Wallpaper</h1>
-  <img src="Alpine-Linux-Wallpaper.png" alt="Alpine Linux Wallpaper preview">
-  <a class="button" href="Alpine-Linux-Wallpaper.png" download="Alpine-Linux-Wallpaper.png">Download Wallpaper</a>
+  <h1>Alpine Linux Wallpapers</h1>
+  <div class="gallery">
+    <div class="item">
+      <img src="Alpine-Linux-Wallpaper.png" alt="Alpine Linux Wallpaper preview">
+      <a class="button" href="Alpine-Linux-Wallpaper.png" download="Alpine-Linux-Wallpaper.png">Download Wallpaper</a>
+    </div>
+    <div class="item">
+      <img src="Alpine-Linux-Wallpaper-2.png" alt="Alpine Linux Wallpaper 2 preview">
+      <a class="button" href="Alpine-Linux-Wallpaper-2.png" download="Alpine-Linux-Wallpaper-2.png">Download Wallpaper 2</a>
+    </div>
+  </div>
 </body>
 </html>
